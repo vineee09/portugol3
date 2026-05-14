@@ -1,2 +1,2 @@
 # portugol3
-repositorio com os programas da disciplina de logica de programaçao
+repositorio com os programas da disciplina de logica de programaçao wow
